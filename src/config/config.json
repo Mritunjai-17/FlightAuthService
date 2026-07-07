@@ -1,0 +1,23 @@
+{
+  "development": {
+    "username": "root",
+    "password": "Mritunjai2660",
+    "database": "Flights_Auth_DB_Dev",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "test": {
+    "username": "root",
+    "password": "Mritunjai2660",
+    "database": "Flights_Auth_DB_Test",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  },
+  "production": {
+    "username": "root",
+    "password": "Mritunjai2660",
+    "database": "Flights_Auth_DB_Prod",
+    "host": "127.0.0.1",
+    "dialect": "mysql"
+  }
+}
